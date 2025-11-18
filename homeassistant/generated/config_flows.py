@@ -604,6 +604,7 @@ FLOWS = {
         "slack",
         "sleep_as_android",
         "sleepiq",
+        "sleepme",
         "slide_local",
         "slimproto",
         "sma",

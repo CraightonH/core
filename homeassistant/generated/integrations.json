@@ -6073,6 +6073,12 @@
       "config_flow": true,
       "iot_class": "cloud_polling"
     },
+    "sleepme": {
+      "name": "SleepMe",
+      "integration_type": "hub",
+      "config_flow": true,
+      "iot_class": "cloud_polling"
+    },
     "slide": {
       "name": "Slide",
       "integrations": {

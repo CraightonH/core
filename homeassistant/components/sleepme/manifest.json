@@ -1,0 +1,11 @@
+{
+  "domain": "sleepme",
+  "name": "SleepMe",
+  "codeowners": ["@CraightonH"],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://www.home-assistant.io/integrations/sleepme",
+  "iot_class": "cloud_polling",
+  "quality_scale": "bronze",
+  "requirements": []
+}
